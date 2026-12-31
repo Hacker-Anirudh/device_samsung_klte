@@ -15,9 +15,6 @@
 # limitations under the License.
 #
 
-# Use HAL1-compatible Camera2 instead of Aperture
-PRODUCT_NO_CAMERA := true
-
 # Inherit some common LineageOS stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
