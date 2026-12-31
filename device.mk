@@ -43,6 +43,10 @@ PRODUCT_COPY_FILES += \
     $(COMMON_PATH)/keylayout/klte/sec_touchkey.kl:system/usr/keylayout/sec_touchkey.kl \
     $(COMMON_PATH)/keylayout/klte/Vendor_04e8_Product_7021.kl:system/usr/keylayout/Vendor_04e8_Product_7021.kl
 
+# Add updater link
+PRODUCT_SYSTEM_PROPERTIES += \
+    lineage.updater.uri=https://raw.githubusercontent.com/samsung-klte/lineage-ota/refs/heads/main/20/klte.json
+
 # Fingerprint
 $(call inherit-product, device/samsung/msm8974-common/fingerprint/product.mk)
 
